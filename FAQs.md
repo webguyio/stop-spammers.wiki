@@ -14,6 +14,6 @@ Yes. They can even work together for an extra layer of protection.
 Yes and no. You can use all Jetpack features except for Jetpack Protect, as it conflicts with Stop Spammers.
 
 **Can I use Stop Spammers with Wordfence (and other spam and security plugins)?**  
-Yes and no. Should you is a better question. Most advanced plugins should not be used with other plugins that do the same thing. For example: cache, SEO, and spam/security plugins usually don't work better by doubling up, and can often conflict, essentially cancelling each other out or even negatively impacting the result you're trying to achieve.
+Yes and no. _Should you_ is a better question. Most advanced plugins should not be used with other plugins that do the same thing. For example: cache, SEO, and spam/security plugins usually don't work better by doubling up, and can often conflict, essentially cancelling each other out or even negatively impacting the result you're trying to achieve.
 
 While some plugins within the same category can actually compliment one-another, and I'm not saying that there are any specifically known issues or bugs as to why you can't, I just personally wouldn't use Stop Spammers and Wordfence together. I'd choose one or the other. There's also memory consumption to consider. Running multiple security plugins, especially on shared hosting could slow your site down or even cause server errors.
