@@ -5,7 +5,7 @@ See: https://github.com/bhadaway/stop-spammers/issues/5.
 Yes. But, you may need to restore visitor IPs: https://support.cloudflare.com/hc/sections/200805497-Restoring-Visitor-IPs.
 
 **Can I use Stop Spammers with WooCommerce (and other ecommerce plugins)?**  
-Yes. But, in some configurations, if you're having issues, you may need to go to _Stop Spammers_ > _Protection Options_ > _Check the Box for "Only Use the Plugin for Standard WordPress Forms"_ > _Save_ if you're running into any issues.
+Yes. But, in some configurations, you may need to go to _Stop Spammers_ > _Protection Options_ > _Check the Box for "Only Use the Plugin for Standard WordPress Forms"_ > _Save_ if you're running into any issues.
 
 **Can I use Stop Spammers with Akismet?**  
 Yes. Stop Spammers can even check Akismet for an extra layer of protection.
