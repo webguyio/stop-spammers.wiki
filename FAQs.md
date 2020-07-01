@@ -5,7 +5,7 @@ See: https://github.com/bhadaway/stop-spammers/issues/5.
 Yes. But, you may need to restore visitor IPs: https://support.cloudflare.com/hc/sections/200805497-Restoring-Visitor-IPs.
 
 **Can I use Stop Spammers with WooCommerce (and other ecommerce plugins)?**  
-Yes. But, in some configurations, you may need to go to _Stop Spammers_ > _Protection Options_ > _Check the Box for "Only Use the Plugin for Standard WordPress Forms"_ > _Save_ if you're running into any issues.
+Yes. But, in some configurations, you may need to go to _Stop Spammers_ > _Protection Options_ > _Toggle off the option for "Only Use the Plugin for Standard WordPress Forms"_ > _Save_ if you're running into any issues.
 
 **Can I use Stop Spammers with Akismet?**  
 Yes. Stop Spammers can even check Akismet for an extra layer of protection.
@@ -15,3 +15,6 @@ Yes and no. You can use all Jetpack features except for Jetpack Protect, as it c
 
 **Can I use Stop Spammers with Wordfence (and other spam and security plugins)?**  
 Yes. The two can compliment each other. However, if you have only a small amount of hosting resources (mainly memory) or aren't even allowing registration on your website, using both might be overkill.
+
+**2FA is failing.**  
+Toggle off the "Check Credentials on All Login Attempts" option and try again.
