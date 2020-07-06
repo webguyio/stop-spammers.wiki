@@ -1,5 +1,4 @@
 **What do I do if I lock myself out of my own site?**
-
 See: https://github.com/bhadaway/stop-spammers/issues/5.
 
 **Can I use Stop Spammers with Cloudflare?**
