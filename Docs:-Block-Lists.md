@@ -10,6 +10,9 @@ Use the spam words list to check comment body, email, and author fields. If a wo
 ## Check URL Shorteners
 Use the URL Shorteners list to check comment body, email, and author fields. If a link here shows up in an email address or author field then block the comment. (wild cards do not work here). Add or delete URLs (one URL per line).
 
+## Check for URLs in Comments
+With this new feature, stop spammers only needs to see a “URL” or “http” before it activates the safeguards. When check for any URLs is active, if stop spammers sees one and you have the second chance form enabled, your real visitors will be able to request access to be whitelisted so that they can post comments with links.
+
 ## Check Agents
 Browsers always include a user agent string when they access a site. A missing user agent is usually a spammer using poorly written software or a leech who is stealing the pages from your site. This option checks for a variety of user agents such as WGET and PHP, Java, or Ruby language standard agents. It also checks for known abusive robots that sometimes submit forms. This is a string search so that all you have to enter is enough of the agent to match. Telesoft matches Telesoft Spider or Telesoft 3.2. Add or delete agent strings (one word per line).
 
