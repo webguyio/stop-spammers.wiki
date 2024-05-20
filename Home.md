@@ -1,1 +1,1 @@
-Welcome to the stop-spammers wiki!
+Welcome to the Stop Spammers wiki.
