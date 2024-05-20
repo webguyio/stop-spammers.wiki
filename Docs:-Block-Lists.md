@@ -1,7 +1,7 @@
 ## Personalized Block List
 Add one email or IP address per line. You can mix email addresses and IP numbers. You can use IPv4 or IPv6 numbers. You can use CIDR format to block a range (e.g. 1.2.3.4/16) or you can use wild cards (e.g. spammer@spam.* or 1.2.3.*).
 
-## Enable Block by User ID
+### Enable Block by User ID
 This is usually not useful as spammers can change the user ID that they use. These are checked after the Allow List so the Allow List overrides any blocking.
 
 ## Spam Words List
