@@ -40,7 +40,7 @@ While in many or even most cases, Stop Spammers can simply be installed in a “
 
 Any time you ever implement a new security measure to block the “bad guys,” you also run the risk of blocking legitimate users or even yourself! These are called false positives and this is a basic principle that’s not at all unique to Stop Spammers.
 
-Additionally, the idea that you can block 100% of spam is false. As long as legitimate users can interact with your website, so too will illegitimate users. There is no measure in the world that you can take to stop 100% of spam; it's more about slowing it down to a manageable place.
+Additionally, the idea that you can block 100% of spam is false. As long as legitimate users can interact with your website, so too will illegitimate users. There is no measure in the world that you can take to stop 100% of spam; it's more about slowing it down to a manageable pace. _Slow Spammers_ might have been a better name for the plugin.
 
 Unfortunately, most of the bad reviews are due to misunderstanding these fundamental facts about spam and security.
 
