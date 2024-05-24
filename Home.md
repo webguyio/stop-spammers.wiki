@@ -28,7 +28,7 @@ Stop Spammers is not a magic, cure-all bullet for your security and spam woes. I
 * Choosing a security-conscious host or enlisting the help of a system admin if you’re self-hosting
 * Installing WordPress manually, using best practices
 * Never using “admin” as a username
-* Using strong passwords (a good rule to go by is if you can remember your password, it’s not really a password — this is a proper password: *JZf=}qsMi_w|ugYNHZDhD3jCVI^fj7z2T-A]D.5F&l(M(|f!x&KoE2Z~h.gP}i0)
+* Using strong passwords (a good rule to go by is if you can remember your password, it’s not really a password — this is a proper password: `*JZf=}qsMi_w|ugYNHZDhD3jCVI^fj7z2T-A]D.5F&l(M(|f!x&KoE2Z~h.gP}i0`)
 * Running your site’s DNS through Cloudflare
 * Installing other security plugins (like Wordfence) alongside Stop Spammers
 * Keeping themes, plugins, and WordPress itself up-to-date
