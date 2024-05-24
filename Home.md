@@ -38,7 +38,11 @@ These are just a handful of basic examples, but there are many other layers for 
 ## Expectations
 While in many or even most cases, Stop Spammers can simply be installed in a “set and forget” manner and do its job just fine automatically, that’s not always the case. As the owner of your website, it’s your responsibility to make sure that everything is in working order and refine your settings as needed. This is especially important if you’re running a site that has membership or store functionality.
 
-Any time you ever implement a new security measure to block the “bad guys,” you also run the risk of blocking legitimate users or even yourself! These are called false positives and this is a basic principle that’s not at all unique to Stop Spammers. Unfortunately, most of the bad reviews are due to misunderstanding this fundamental fact.
+Any time you ever implement a new security measure to block the “bad guys,” you also run the risk of blocking legitimate users or even yourself! These are called false positives and this is a basic principle that’s not at all unique to Stop Spammers.
+
+Additionally, the idea that you can block 100% of spam is false. As long as legitimate users can interact with your website, so too will illegitimate users always be able to. There is no measure in the world you can take to stop it 100%; it's more about slowing it down to manageable place.
+
+Unfortunately, most of the bad reviews are due to misunderstanding these fundamental facts about spam and security.
 
 ## Attitude
 Having the right attitude about the security of your website can save you a lot of stress.
